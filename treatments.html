@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,23 +7,53 @@
     <link rel="stylesheet" href="./styles.css/style.css">
 </head>
 <body>
-   
-    <img src="./assets/Logo.jpeg" alt="Logo do Site" class="logo">
 
-    <header class="cabecalho">  
-        <nav class="cabecalho__menu">
-            <a href="/index.html" class="cabecalho__menu__link">Início</a> 
-            <a href="/about.html" class="cabecalho__menu__link">Sobre</a>
-            <a href="/treatments.html" class="cabecalho__menu__link">Tratamentos</a>
-            <a href="/reviews.html" class="cabecalho__menu__link">Avaliações</a>
-            <a href="/contact.html" class="cabecalho__menu__link">Contatos</a>
+        <header class="cabecalho">
+        <div class="cabecalho__inner">
+            <a href="index.html"><img src="./assets/Logo.jpeg" alt="Cleo Ribeiro Podologia" class="logo"></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="cabecalho__menu">
+            <a href="index.html" class="cabecalho__menu__link">Início</a>
+            <a href="about.html" class="cabecalho__menu__link">Sobre</a>
+            <a href="treatments.html" class="cabecalho__menu__link">Tratamentos</a>
+            <a href="reviews.html" class="cabecalho__menu__link">Avaliações</a>
+            <a href="contact.html" class="cabecalho__menu__link">Contatos</a>
          </nav>
+        </div>
     </header>
 
-    <a href="https://wa.me/041997709976" class="whatsapp-button">
-        <img src="./assets/WhatsApp.png" alt="Botão para WhatsApp">
-    </a>
- 
+    <main class="pagina">
+        <h1 class="pagina__titulo">Tratamentos</h1>
+        <p class="pagina__sub">Cuidados especializados para a saúde e o conforto dos seus pés.</p>
 
+        <section class="grade">
+            <div class="card"><h2>Calos</h2><img src="https://images.unsplash.com/photo-1545463913-5083aa7359a6?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Calos" loading="lazy"><p>Remoção de calos e calosidades, aliviando a pressão e o desconforto ao caminhar.</p></div>
+            <div class="card"><h2>Micose</h2><img src="https://images.unsplash.com/photo-1573717006464-2933e14c2fae?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Micose" loading="lazy"><p>Tratamento de fungos nas unhas e na pele, com acompanhamento da evolução.</p></div>
+            <div class="card"><h2>Fissuras</h2><img src="https://images.unsplash.com/photo-1675159364615-38e1f6b62282?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Fissuras" loading="lazy"><p>Cuidado com rachaduras nos calcanhares, devolvendo hidratação e maciez à pele.</p></div>
+            <div class="card"><h2>Laserterapia</h2><img src="https://images.unsplash.com/photo-1746806942799-b4db209e9a6b?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Laserterapia" loading="lazy"><p>Laser de baixa potência que auxilia na cicatrização e no combate a fungos.</p></div>
+            <div class="card"><h2>Correção de Unha</h2><img src="https://images.unsplash.com/photo-1779636198585-658170ee0283?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Correção de Unha" loading="lazy"><p>Órteses que corrigem a curvatura da unha de forma gradual e confortável.</p></div>
+            <div class="card"><h2>Unha Encravada</h2><img src="./assets/unha-encravada-inflamada.jpg" class="card__imagem" alt="Unha Encravada" loading="lazy"><p>Desencravamento da unha, com cuidados após a remoção para evitar que volte a encravar.</p></div>
+            <div class="card"><h2>Olho de Peixe</h2><img src="https://images.unsplash.com/photo-1678396618095-7be9f0fa49b3?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Olho de Peixe" loading="lazy"><p>Tratamento de verrugas plantares com técnicas seguras e eficazes.</p></div>
+            <div class="card"><h2>Pacientes Diabéticos</h2><img src="https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Pacientes Diabéticos" loading="lazy"><p>Atendimento preventivo e cuidadoso para a saúde do pé diabético.</p></div>
+        </section>
+
+        <p style="margin-top:30px"><a href="https://wa.me/5541997709976" class="botao">Agendar uma avaliação</a></p>
+    </main>
+
+    <a href="https://wa.me/5541997709976" class="whatsapp-button">
+        <img src="./assets/whatsApp.png" alt="Botão para WhatsApp">
+    </a>
+
+    <footer class="rodape">
+        <div class="rodape__redes">
+            <a href="https://www.instagram.com/podologiacleoribeiro/" target="_blank"><img src="./assets/instagram.png" alt="Instagram"></a>
+            <a href="https://www.facebook.com/share/cyb91dyK4aKfGMfW/?mibextid=LQQJ4d/" target="_blank"><img src="./assets/facebook.png" alt="Facebook"></a>
+            <a href="https://wa.me/5541997709976" target="_blank"><img src="./assets/whatsApp.png" alt="WhatsApp"></a>
+        </div>
+        <span>(41) 99770-9976</span>
+        <span>Desenvolvido por [seu nome]</span>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

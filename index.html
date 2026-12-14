@@ -11,16 +11,18 @@
 
 <body>
 
-    <img src="./assets/Logo.jpeg" alt="Logo do Site" class="logo">
-
-    <header class="cabecalho">  
-        <nav class="cabecalho__menu">
-            <a href="/index.html" class="cabecalho__menu__link">Início</a> 
-            <a href="/about.html" class="cabecalho__menu__link">Sobre</a>
-            <a href="/treatments.html" class="cabecalho__menu__link">Tratamentos</a>
-            <a href="/reviews.html" class="cabecalho__menu__link">Avaliações</a>
-            <a href="/contact.html" class="cabecalho__menu__link">Contatos</a>
+        <header class="cabecalho">
+        <div class="cabecalho__inner">
+            <a href="index.html"><img src="./assets/Logo.jpeg" alt="Cleo Ribeiro Podologia" class="logo"></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="cabecalho__menu">
+            <a href="index.html" class="cabecalho__menu__link">Início</a> 
+            <a href="about.html" class="cabecalho__menu__link">Sobre</a>
+            <a href="treatments.html" class="cabecalho__menu__link">Tratamentos</a>
+            <a href="reviews.html" class="cabecalho__menu__link">Avaliações</a>
+            <a href="contact.html" class="cabecalho__menu__link">Contatos</a>
          </nav>
+        </div>
     </header>
 
    
@@ -41,7 +43,7 @@
             <div class="home__sobre__conteudo">
                 <h2>A Podóloga</h2>
                 <p>Olá, sou Cleonice Ribeiro, podóloga com mais de 3 anos de experiência e formada com dedicação na área de cuidados com a saúde dos pés...</p>
-                <a href="#">Saiba mais</a>
+                <a href="about.html">Saiba mais</a>
             </div> 
 
         </section>
@@ -63,65 +65,88 @@
 
     </div>
 
+    <div class="secao__titulo">
+        <h2>Tratamentos</h2>
+        <p>Cuidados especializados para a saúde e o conforto dos seus pés.</p>
+    </div>
+
     <section class="card__container">
 
         <div class="card">
             <h2>Unha Encravada</h2>
-            <img src="assets/unha-encravada-inflamada.jpg" class="card__imagem">
-            <a href="#">Saiba mais</a>
-        </div>      
-
-        <div class="card">
-            <h2>Unha Encravada</h2>
-            <p>Oferecemos serviços para desencravar unha, com cuidados após a remoção</p>
-            <a href="#">Saiba mais</a>
-        </div>       
-
-        <div class="card">
-            <h2>Unha Encravada</h2>
-            <p>Oferecemos serviços para desencravar unha, com cuidados após a remoção</p>
-            <a href="#">Saiba mais</a>
-        </div>       
-
-        <div class="card">
-            <h2>Unha Encravada</h2>
-            <p>Oferecemos serviços para desencravar unha, com cuidados após a remoção</p>
-            <a href="#">Saiba mais</a>
-        </div>  
-              
-    </section>
-
-    <div class="home__depoimentos__titulo">
-        <h2>Depoimentos</h2>
-    </div>
-
-    <section class="home__depoimentos__container">
-
-
-        <div class="home__depoimentos__conteudo"> 
-            <h2> Joana </h2>
-            <p> 
-                Aqui está um exemplo de depoimento genérico que pode ser adaptado para diferentes contextos:
-                
-                "Foi uma experiência incrível! O atendimento foi excelente, e os resultados superaram minhas expectativas. Recomendo para todos que procuram um serviço de qualidade."
-                
-                </p>
+            <img src="assets/unha-encravada-inflamada.jpg" class="card__imagem" alt="Unha encravada">
+            <a href="treatments.html">Saiba mais</a>
         </div>
 
+        <div class="card">
+            <h2>Micose</h2><img src="https://images.unsplash.com/photo-1573717006464-2933e14c2fae?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Micose" loading="lazy">
+            <p>Tratamento de fungos nas unhas e na pele, com acompanhamento da evolução.</p>
+            <a href="treatments.html">Saiba mais</a>
+        </div>
 
+        <div class="card">
+            <h2>Calos</h2><img src="https://images.unsplash.com/photo-1545463913-5083aa7359a6?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Calos" loading="lazy">
+            <p>Remoção de calos e calosidades, aliviando a pressão e o desconforto ao caminhar.</p>
+            <a href="treatments.html">Saiba mais</a>
+        </div>
+
+        <div class="card">
+            <h2>Pacientes Diabéticos</h2><img src="https://images.unsplash.com/photo-1758691462863-9e1b8a863140?w=600&h=380&fit=crop&q=70&auto=format" class="card__imagem" alt="Pacientes Diabéticos" loading="lazy">
+            <p>Atendimento preventivo e cuidadoso para a saúde do pé diabético.</p>
+            <a href="treatments.html">Saiba mais</a>
+        </div>
 
     </section>
 
+    <div class="secao__titulo">
+        <h2>Depoimentos</h2>
+        <p>O que dizem as pacientes que já passaram por aqui.</p>
+    </div>
 
-    <a href="https://wa.me/041997709976" class="whatsapp-button">
-        <img src="./assets/WhatsApp.png" alt="Botão para WhatsApp">
+    <div class="pagina" style="padding-top:30px">
+
+        <!-- EXEMPLOS: substituir pelos depoimentos reais das pacientes -->
+        <section class="grade">
+            <div class="depoimento">
+                <p>"Foi uma experiência incrível! O atendimento foi excelente e os resultados superaram minhas expectativas."</p>
+                <div class="depoimento__autor"><span>J</span><div><b>Joana</b><small>[idade]</small></div></div>
+            </div>
+            <div class="depoimento">
+                <p>"[Depoimento real de paciente]"</p>
+                <div class="depoimento__autor"><span>?</span><div><b>[Nome]</b><small>[idade]</small></div></div>
+            </div>
+        </section>
+        <p style="margin-top:30px;text-align:center"><a href="reviews.html" class="botao">Ver todas as avaliações</a></p>
+    </div>
+
+    <!-- Pop-up de promoções -->
+    <div class="promo" id="promo">
+        <div class="promo__caixa">
+            <button class="promo__fechar" aria-label="Fechar">×</button>
+            <h2>Promoção</h2>
+            <p>[Texto da promoção do mês, ex.: desconto na primeira avaliação]</p>
+            <a href="https://wa.me/5541997709976" class="botao">Agendar pelo WhatsApp</a>
+        </div>
+    </div>
+
+
+    <a href="https://wa.me/5541997709976" class="whatsapp-button">
+        <img src="./assets/whatsApp.png" alt="Botão para WhatsApp">
     </a>
 
 
-    <footer class="rodape">    
+    <script src="script.js"></script>
 
+
+    <footer class="rodape">
+        <div class="rodape__redes">
+            <a href="https://www.instagram.com/podologiacleoribeiro/" target="_blank"><img src="./assets/instagram.png" alt="Instagram"></a>
+            <a href="https://www.facebook.com/share/cyb91dyK4aKfGMfW/?mibextid=LQQJ4d/" target="_blank"><img src="./assets/facebook.png" alt="Facebook"></a>
+            <a href="https://wa.me/5541997709976" target="_blank"><img src="./assets/whatsApp.png" alt="WhatsApp"></a>
+        </div>
+        <span>(41) 99770-9976</span>
+        <span>Desenvolvido por [seu nome]</span>
     </footer>
-
 
 </body>
 

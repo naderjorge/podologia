@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,16 +10,18 @@
 <body>
    
 
-    <img src="./assets/Logo.jpeg" alt="Logo do Site" class="logo">
-
-    <header class="cabecalho">  
-        <nav class="cabecalho__menu">
-            <a href="/index.html" class="cabecalho__menu__link">Início</a> 
-            <a href="/about.html" class="cabecalho__menu__link">Sobre</a>
-            <a href="/treatments.html" class="cabecalho__menu__link">Tratamentos</a>
-            <a href="/reviews.html" class="cabecalho__menu__link">Avaliações</a>
-            <a href="/contact.html" class="cabecalho__menu__link">Contatos</a>
+        <header class="cabecalho">
+        <div class="cabecalho__inner">
+            <a href="index.html"><img src="./assets/Logo.jpeg" alt="Cleo Ribeiro Podologia" class="logo"></a>
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="cabecalho__menu">
+            <a href="index.html" class="cabecalho__menu__link">Início</a> 
+            <a href="about.html" class="cabecalho__menu__link">Sobre</a>
+            <a href="treatments.html" class="cabecalho__menu__link">Tratamentos</a>
+            <a href="reviews.html" class="cabecalho__menu__link">Avaliações</a>
+            <a href="contact.html" class="cabecalho__menu__link">Contatos</a>
          </nav>
+        </div>
     </header>
 
     
@@ -27,7 +29,7 @@
         
         <h2 class="apresentacao__links__subtitulo">Entre em contato!</h2>
 
-        <a class="apresentacao__links__navegacao" href="https://wa.me/041997709976">
+        <a class="apresentacao__links__navegacao" href="https://wa.me/5541997709976">
             <img src="./assets/whatsApp.png">
             WhatsApp
         </a>
@@ -49,9 +51,44 @@
 
     </div>
 
-    <a href="https://wa.me/041997709976" class="whatsapp-button">
-        <img src="./assets/WhatsApp.png" alt="Botão para WhatsApp">
+    <section class="pagina">
+        <div class="grade">
+            <div class="info">
+                <h3>Horário de atendimento</h3>
+                <ul>
+                    <li>Segunda a sexta: [horário]</li>
+                    <li>Sábado: [horário]</li>
+                </ul>
+            </div>
+            <div class="info">
+                <h3>Telefone</h3>
+                <p>(41) 99770-9976</p>
+                <p><a href="https://wa.me/5541997709976" class="botao">Chamar no WhatsApp</a></p>
+            </div>
+            <div class="info">
+                <h3>Locais de atendimento</h3>
+                <ul>
+                    <li><a href="#">[Local 1 – link do site]</a></li>
+                    <li><a href="#">[Local 2 – link do site]</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/5541997709976" class="whatsapp-button">
+        <img src="./assets/whatsApp.png" alt="Botão para WhatsApp">
     </a>
 
+    <footer class="rodape">
+        <div class="rodape__redes">
+            <a href="https://www.instagram.com/podologiacleoribeiro/" target="_blank"><img src="./assets/instagram.png" alt="Instagram"></a>
+            <a href="https://www.facebook.com/share/cyb91dyK4aKfGMfW/?mibextid=LQQJ4d/" target="_blank"><img src="./assets/facebook.png" alt="Facebook"></a>
+            <a href="https://wa.me/5541997709976" target="_blank"><img src="./assets/whatsApp.png" alt="WhatsApp"></a>
+        </div>
+        <span>(41) 99770-9976</span>
+        <span>Desenvolvido por [seu nome]</span>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
